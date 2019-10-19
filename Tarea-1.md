@@ -29,7 +29,8 @@ EJEMPLO 1:
 
 EJEMPLO 2:
 
-
+<img src="https://raw.githubusercontent.com/jonathan-sangurima/fundamentos-computacionales/master/ejemplo2.jpg" width="500">
 
 EJEMPLO 3:
 
+<img src="https://raw.githubusercontent.com/jonathan-sangurima/fundamentos-computacionales/master/ejemplo3.jpg" width="500">
