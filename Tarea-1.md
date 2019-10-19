@@ -23,5 +23,9 @@ EJEMPLO 3: Cargar un celular
 4. Asentar el teléfono.
 
 ## Algoritmos que resuelvan problemas matemáticos:
+EJEMPLO 1:
+<img src="https://raw.githubusercontent.com/jonathan-sangurima/fundamentos-computacionales/master/ejemplo1.jpg" width="500">
+EJEMPLO 2:
 
+EJEMPLO 3:
 
